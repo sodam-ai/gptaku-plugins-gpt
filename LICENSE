@@ -1,0 +1,18 @@
+SoDam AI Studio
+
+Root Project License Notice
+
+Copyright (c) SoDam AI Studio.
+
+This root repository documentation, integration layer, Codex adapter layer,
+launcher scripts, and multilingual README set are provided under the name
+"SoDam AI Studio".
+
+Important notice:
+
+- This notice applies to the root-level integration work in this repository.
+- Some upstream plugin repositories included as submodules or mirrored source
+  folders may keep their own notices inside their own directories.
+- When using or redistributing this repository, review the notices that exist
+  inside each bundled upstream plugin folder as well.
+

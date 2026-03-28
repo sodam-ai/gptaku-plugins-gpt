@@ -1,0 +1,26 @@
+ideation/
+.DS_Store
+.omc/
+.claude/
+CLAUDE.md
+PLUGIN_STANDARD.md
+VERSIONING.md
+validate_plugins.py
+PRD/
+PRD-*/
+RESEARCH/
+scripts/
+.kkirikkiri/
+.fix-standard/
+hello-vibecoding.html
+
+# Keep the dual Codex + Claude CLI porting scripts tracked
+!scripts/
+!scripts/build-codex-skills.ps1
+!scripts/install-codex-skills.ps1
+!scripts/test-dual-setup.ps1
+!scripts/claude-with-gptaku.cmd
+!scripts/install-codex-skills.cmd
+!scripts/test-dual-setup.cmd
+!codex/skills/prd/
+!codex/skills/prd/SKILL.md
